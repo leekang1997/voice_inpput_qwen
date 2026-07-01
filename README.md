@@ -26,6 +26,10 @@ Ctrl+F1
 - `systemd/fun-asr-nano-local-ptt.service.template`：systemd 模板
 - `docs/method.md`：完整做法说明
 
+项目展示页：
+
+- http://101.200.162.39/local-voice-input-method.html
+
 ## 不上传的内容
 
 `.gitignore` 已排除以下内容：
