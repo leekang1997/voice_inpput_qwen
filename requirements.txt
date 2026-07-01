@@ -1,0 +1,6 @@
+torch
+evdev
+soundfile
+funasr
+transformers
+modelscope

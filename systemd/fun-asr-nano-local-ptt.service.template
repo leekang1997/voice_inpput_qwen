@@ -1,0 +1,15 @@
+[Unit]
+Description=Fun-ASR Nano local push-to-talk dictation
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=__PROJECT_ROOT__/bin/run_local_ptt_service.sh
+Restart=on-failure
+RestartSec=3
+Environment=XDG_RUNTIME_DIR=%t
+Environment=PATH=__PROJECT_ROOT__/.venv/bin:/usr/local/bin:/usr/bin:/bin
+
+[Install]
+WantedBy=graphical-session.target

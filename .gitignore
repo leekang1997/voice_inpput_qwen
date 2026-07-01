@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Model weights and downloaded model assets are intentionally not published.
+model/
+vendor/Fun-ASR/
+
+# Runtime audio, clipboard text, and local cache.
+runtime/
+*.wav
+*.mp3
+*.flac
+failed_recordings/
+history.log
+latest_result.txt
+
+# Local system files.
+.DS_Store
+Thumbs.db
+.env
+*.log
